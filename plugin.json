@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "kanban",
+	"version": "0.1.0",
+	"title": "Kanban",
+	"description": "Kanban boards for every Pi Roam session: four columns with drag and drop, card attachments, automatic start of Todo cards when the session agent is idle, and agent tools for planning and completing work.",
+	"icon": "view_column_2",
+	"requires": ["pi.harness"]
+}
